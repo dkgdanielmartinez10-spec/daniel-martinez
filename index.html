@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | Daniel Martínez</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="contenedor nav-contenedor">
+      <a href="index.html" class="logo">DM</a>
+
+      <button class="btn-menu" id="btnMenu" aria-label="Abrir menú">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+        <button type="button" class="btn-tema" id="btnTema">Tema oscuro</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre-mi" class="hero">
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <span class="etiqueta">Aprendiz de Análisis y Desarrollo de Software (ADSO)</span>
+          <h1>Hola, soy Daniel Martínez</h1>
+          <p>
+            Durante mi formación he trabajado con
+            HTML5, CSS3, Flexbox, CSS Grid, Bootstrap, Tailwind CSS, JavaScript y bases de datos relacionales.
+            Aquí presento algunos de los trabajos realizados durante mi proceso formativo.
+          </p>
+          <div class="hero-botones">
+            <a href="proyectos.html" class="btn-principal">Ver los 6 proyectos</a>
+            <a href="#contacto" class="btn-secundario">Contactar</a>
+          </div>
+        </div>
+
+        <div class="hero-imagen">
+          <img src="img/imagen_perfil_portafolio.jpg.jpeg" alt="Foto de Daniel Martínez">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <h2>Proyectos destacados</h2>
+          <p>Tres trabajos representativos de mi avance en diseño y maquetación web.</p>
+        </div>
+
+        <div class="grid-proyectos">
+          <article class="tarjeta">
+            <div class="tarjeta-cuerpo">
+              <div class="tecnologias">
+                <span>HTML5</span>
+                <span>Bootstrap 5</span>
+                <span>CSS3</span>
+              </div>
+              <h3>HotelesDM</h3>
+              <p>
+                Interfaz de búsqueda de alojamiento con barra de filtros por ciudad, fechas, huéspedes y beneficios destacados.
+              </p>
+              <a href="proyectos/hoteles-dm/index.html" class="enlace-proyecto">Ver proyecto →</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-cuerpo">
+              <div class="tecnologias">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Bootstrap</span>
+              </div>
+              <h3>Hoja de Vida Web</h3>
+              <p>
+                Currículum digital adaptable con perfil profesional ADSO, nivel de dominio técnico, formación y descarga directa.
+              </p>
+              <a href="https://dkgdanielmartinez10-spec.github.io/Hoja-de-Vida-/" class="enlace-proyecto" target="_blank">Ver proyecto →</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-cuerpo">
+              <div class="tecnologias">
+                <span>HTML5</span>
+                <span>Tailwind CSS</span>
+              </div>
+              <h3>Componentes UI en Tailwind</h3>
+              <p>
+                Práctica de interfaces responsivas: barra de navegación, tarjeta de perfil, tareas, grilla, formulario y planes.
+              </p>
+              <a href="proyectos/tailwind-ui/index.html" class="enlace-proyecto">Ver proyecto →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="centro-boton">
+          <a href="proyectos.html" class="btn-principal">Ver todos los proyectos (6)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion seccion-alt">
+      <div class="contenedor contacto-caja">
+        <h2>Contacto</h2>
+        <p>Si deseas comunicarte conmigo para proyectos o prácticas, puedes escribirme por cualquiera de estos medios:</p>
+        <div class="contacto-datos">
+          <a href="mailto:dkgdanielmartinez10@gmail.com" class="dato-item">
+            <strong>Correo:</strong> dkgdanielmartinez10@gmail.com
+          </a>
+          <a href="https://wa.me/573148774475" target="_blank" class="dato-item">
+            <strong>WhatsApp:</strong> +57 314 877 4475
+          </a>
+          <a href="https://github.com/dkgdanielmartinez10-spec" target="_blank" class="dato-item">
+            <strong>GitHub:</strong> dkgdanielmartinez10-spec
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>Daniel Martínez — Aprendiz ADSO | Medellín, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

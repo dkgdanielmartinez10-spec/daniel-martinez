@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos | Daniel Martínez</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="contenedor nav-contenedor">
+      <a href="index.html" class="logo">DM</a>
+
+      <button class="btn-menu" id="btnMenu" aria-label="Abrir menú">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html#sobre-mi">Sobre mí</a>
+        <a href="proyectos.html" class="activo">Proyectos</a>
+        <a href="index.html#contacto">Contacto</a>
+        <button type="button" class="btn-tema" id="btnTema">Tema oscuro</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <div class="seccion-cabecera">
+        <a href="index.html" class="volver">← Volver al inicio</a>
+        <h1>Todos mis proyectos (6)</h1>
+        <p>Explora y navega entre los trabajos realizados con HTML, CSS, Flexbox, Grid, Bootstrap y Tailwind CSS.</p>
+      </div>
+
+      <nav class="indice-proyectos" aria-label="Navegación entre proyectos">
+        <a href="#p1">1. HotelesDM</a>
+        <a href="#p2">2. Hoja de Vida</a>
+        <a href="#p3">3. Tailwind UI</a>
+        <a href="#p4">4. Grid + Flexbox</a>
+        <a href="#p5">5. EcoVida</a>
+        <a href="#p6">6. Mi Hotel Web</a>
+      </nav>
+
+      <div class="grid-proyectos">
+        <article id="p1" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>Bootstrap 5</span>
+              <span>CSS3</span>
+            </div>
+            <h3>1. HotelesDM</h3>
+            <p>
+              Página de reservas y búsqueda de hoteles con formulario de destino, fechas, selección de huéspedes y beneficios.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="proyectos/hoteles-dm/index.html" class="enlace-proyecto">Abrir proyecto →</a>
+              <a href="#p2" class="siguiente">Siguiente ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="p2" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Bootstrap</span>
+            </div>
+            <h3>2. Hoja de Vida Web</h3>
+            <p>
+              Sitio personal tipo currículum con perfil profesional, barras de dominio técnico, formación y botón de descarga.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="https://dkgdanielmartinez10-spec.github.io/Hoja-de-Vida-/" class="enlace-proyecto" target="_blank">Abrir en GitHub Pages →</a>
+              <a href="#p3" class="siguiente">Siguiente ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="p3" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <h3>3. Componentes UI en Tailwind</h3>
+            <p>
+              Práctica con tarjeta de presentación, lista de tareas, grilla de 6 columnas, formulario de registro y tabla de planes.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="proyectos/tailwind-ui/index.html" class="enlace-proyecto">Abrir proyecto →</a>
+              <a href="#p4" class="siguiente">Siguiente ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="p4" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>CSS Grid</span>
+              <span>Flexbox</span>
+            </div>
+            <h3>4. Maquetación Grid + Flexbox</h3>
+            <p>
+              Estructura combinada con barra de navegación superior, tarjetas de planes, barra lateral, contenido y galería.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="proyectos/grid-flex/index.html" class="enlace-proyecto">Abrir proyecto →</a>
+              <a href="#p5" class="siguiente">Siguiente ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="p5" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Flexbox</span>
+            </div>
+            <h3>5. EcoVida</h3>
+            <p>
+              Portal informativo sobre sostenibilidad y hábitos ecológicos con barra de categorías y tarjetas de artículos.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="proyectos/ecovida/index.html" class="enlace-proyecto">Abrir proyecto →</a>
+              <a href="#p6" class="siguiente">Siguiente ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="p6" class="tarjeta">
+          <div class="tarjeta-cuerpo">
+            <div class="tecnologias">
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+            <h3>6. Mi Hotel Web</h3>
+            <p>
+              Interfaz tipo panel con menú lateral fijo y cambio de secciones mediante botones tipo radio en CSS puro.
+            </p>
+            <div class="tarjeta-pie">
+              <a href="proyectos/mi-hotel/index.html" class="enlace-proyecto">Abrir proyecto →</a>
+              <a href="#p1" class="siguiente">Volver al 1 ↑</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>Daniel Martínez — Aprendiz ADSO | Medellín, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
